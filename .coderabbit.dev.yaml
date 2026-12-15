@@ -1,0 +1,6 @@
+version: 3
+reviews:
+  auto_review:
+    enabled: true
+    base_branches:
+      - ^codex/verify-overlap-smoke-base-
