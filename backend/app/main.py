@@ -7,6 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.database import Base, engine
+from app import verify_overlap_smoke
 from app.routes import todos
 
 
@@ -39,6 +40,7 @@ app.add_middleware(
 
 # Include routers
 app.include_router(todos.router)
+app.include_router(verify_overlap_smoke.router)
 
 
 @app.get("/api/health")
